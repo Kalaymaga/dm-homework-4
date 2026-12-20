@@ -1,0 +1,48 @@
+Start testing: Dec 20 17:14 MSK
+----------------------------------------------------------
+1/3 Testing: Task5Tests
+1/3 Test: Task5Tests
+Command: "/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/task5_tests"
+Directory: /mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build
+"Task5Tests" start time: Dec 20 17:14 MSK
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"Task5Tests" end time: Dec 20 17:14 MSK
+"Task5Tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: Task6Tests
+2/3 Test: Task6Tests
+Command: "/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/task6_tests"
+Directory: /mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build
+"Task6Tests" start time: Dec 20 17:14 MSK
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task6Tests" end time: Dec 20 17:14 MSK
+"Task6Tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: Task7Tests
+3/3 Test: Task7Tests
+Command: "/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/task7_tests"
+Directory: /mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build
+"Task7Tests" start time: Dec 20 17:14 MSK
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task7Tests" end time: Dec 20 17:14 MSK
+"Task7Tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 20 17:14 MSK

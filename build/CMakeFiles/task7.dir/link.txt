@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/task7.dir/link.d CMakeFiles/task7.dir/task_7/main.cpp.o -o task7

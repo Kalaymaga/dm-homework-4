@@ -1,0 +1,4 @@
+Task5Tests 1 0.0357333
+Task6Tests 1 0.0093528
+Task7Tests 1 0.0104442
+---

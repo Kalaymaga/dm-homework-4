@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/task6_tests.dir/link.d CMakeFiles/task6_tests.dir/task6/tests.cpp.o -o task6_tests

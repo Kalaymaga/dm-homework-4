@@ -1,0 +1,9 @@
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task5.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task6.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task7.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task5_tests.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task6_tests.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/task7_tests.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/test.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Cotlu/Desktop/ITMO/DM/dm-homework-4/dm-homework-4/build/CMakeFiles/rebuild_cache.dir
